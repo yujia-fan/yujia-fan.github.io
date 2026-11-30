@@ -47,12 +47,14 @@ Include concise entries for:
 
 ### Publications
 
-List only the four publications in which Yujia Fan is an author. Bold `Yujia Fan` in every author list.
+List only the six publications in which Yujia Fan is an author. Bold `Yujia Fan` in every author list.
 
 1. TOSEM 2026: *The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering.* Mark as accepted/to appear. Do not add a PDF or preprint link.
 2. ASE 2026: *WebCQ: Cooperative Multi-Agent Deep Reinforcement Learning for Scalable Web GUI Testing.* Mark as to appear and include the existing public preprint link.
 3. ICSME 2024: *Leveraging Large Vision-Language Model for Better Automatic Web GUI Testing.* Include the existing public PDF/preprint link.
 4. ASE 2024: *Can Cooperative Multi-Agent Reinforcement Learning Boost Automatic Web Testing? An Exploratory Study.* Include the existing public PDF link.
+5. JCST 2025: *HmTest: Automated Testing of HarmonyOS Apps via Model-Driven Navigation and Reinforcement Learning.* Link the venue page; do not invent a paper PDF link.
+6. DSA 2023: *A Comprehensive Evaluation of Q-Learning Based Automatic Web GUI Testing.* Include the existing public PDF link.
 
 Use the publication titles, author orders, venue information, and links from Yepang Liu's public homepage. Do not imply that the TOSEM manuscript is publicly available.
 
