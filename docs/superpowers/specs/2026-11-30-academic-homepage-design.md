@@ -34,16 +34,15 @@ The navigation and body contain only these sections, in this order:
 
 ### About Me
 
-Use a short first-person introduction. Describe Yujia Fan as a Ph.D. student at SUSTech advised by Prof. Yepang Liu. State research interests conservatively as software engineering, software testing, reinforcement learning for software engineering, and AI-assisted GUI testing.
+Use a short first-person introduction. Describe Yujia Fan as a Ph.D. student in the Department of Computer Science and Engineering at SUSTech, advised by Prof. Yepang Liu. State research interests conservatively as software engineering, software testing, reinforcement learning for software engineering, and AI-assisted GUI testing.
 
 ### News
 
 Include concise entries for:
 
-- November 2026: Outstanding Graduate Student, Southern University of Science and Technology.
+- November 2026: TOSEM paper accepted.
 - October 2026: National Scholarship.
-- 2026: TOSEM paper accepted.
-- 2026: WebCQ accepted to ASE 2026.
+- June 2026: WebCQ received a clear accept at ASE 2026, with a 9.3% acceptance rate.
 
 ### Publications
 
@@ -65,9 +64,9 @@ Use the publication titles, author orders, venue information, and links from Yep
 
 ### Education
 
-- 2024-present: Ph.D. student, Southern University of Science and Technology; advisor: Prof. Yepang Liu.
-- 2021-2024: M.Sc., Southern University of Science and Technology; advisor: Prof. Yepang Liu.
-- 2017-2021: B.Sc. in Computer Science and Technology, Hunan University.
+- 2024-present: Ph.D. student, Department of Computer Science and Engineering, Southern University of Science and Technology; advisor: Prof. Yepang Liu.
+- 2021-2024: M.Sc., Department of Computer Science and Engineering, Southern University of Science and Technology; advisor: Prof. Yepang Liu.
+- 2017-2021: B.Sc., College of Computer Science and Electronic Engineering, Hunan University.
 
 ## Explicit Omissions
 

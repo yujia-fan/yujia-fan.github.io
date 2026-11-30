@@ -10,15 +10,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student at the [Southern University of Science and Technology](https://www.sustech.edu.cn/en/), advised by Prof. [Yepang Liu](https://yepangliu.github.io/).
+I am a Ph.D. student in the Department of Computer Science and Engineering at the [Southern University of Science and Technology](https://www.sustech.edu.cn/en/), advised by Prof. [Yepang Liu](https://yepangliu.github.io/).
 
 My research interests include software engineering, software testing, reinforcement learning for software engineering, and AI-assisted GUI testing.
 
 # 🔥 News
-- *2026.11*: Received the Outstanding Graduate Student Award from Southern University of Science and Technology.
+- *2026.11*: Our paper *The State of RL4SE* was accepted by ACM TOSEM.
 - *2026.10*: Received the National Scholarship.
-- *2026*: Our paper *The State of RL4SE* was accepted by ACM TOSEM.
-- *2026*: Our paper *WebCQ* was accepted by ASE 2026.
+- *2026.06*: Our paper *WebCQ* received a clear accept at ASE 2026 (acceptance rate: 9.3%).
 
 # 📝 Publications
 
@@ -39,6 +38,6 @@ My research interests include software engineering, software testing, reinforcem
 - *2026.10*: National Scholarship.
 
 # 📖 Education
-- *2024–Present*: Ph.D. student, Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
-- *2021–2024*: M.Sc., Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
-- *2017–2021*: B.Sc. in Computer Science and Technology, Hunan University.
+- *2024–Present*: Ph.D. student, Department of Computer Science and Engineering, Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
+- *2021–2024*: M.Sc., Department of Computer Science and Engineering, Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
+- *2017–2021*: B.Sc., College of Computer Science and Electronic Engineering, Hunan University.
