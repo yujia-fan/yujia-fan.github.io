@@ -12,7 +12,8 @@ Clarify the selectivity of two 2026 scholarships on the homepage using concise E
 - Describe it as awarded to approximately 20% of PhD students in the Department of Computer Science and Engineering.
 - Date the awards October 2026 and September 2026, respectively.
 - Retain the Outstanding Graduate Student award in Honors and Awards without a selectivity percentage; do not add it to News.
-- Keep the News and Honors and Awards sections consistent.
+- Keep the National Scholarship in both News and Honors and Awards.
+- List the Highest-Tier Academic Scholarship only in Honors and Awards, not in News.
 
 ## Verification
 
