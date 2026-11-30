@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Yujia Fan avatar placeholder</title>
+  <desc id="desc">A blue circular placeholder containing the initials YF.</desc>
+  <rect width="512" height="512" rx="256" fill="#2f5d7c"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#dbe8f0" stroke-width="12"/>
+  <text x="256" y="294" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" text-anchor="middle">YF</text>
+</svg>

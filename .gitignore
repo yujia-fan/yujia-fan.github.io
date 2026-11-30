@@ -1,3 +1,9 @@
 _site/
 push.sh
 .DS_Store
+.bundle/
+.bundle-user/
+.gem-spec-cache/
+.local-bin/
+.local-gems/
+vendor/

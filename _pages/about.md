@@ -3,56 +3,42 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am a Ph.D. student at the [Southern University of Science and Technology](https://www.sustech.edu.cn/en/), advised by Prof. [Yepang Liu](https://yepangliu.github.io/).
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
-
+My research interests include software engineering, software testing, reinforcement learning for software engineering, and AI-assisted GUI testing.
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026.11*: Received the Outstanding Graduate Student Award from Southern University of Science and Technology.
+- *2026.10*: Received the National Scholarship.
+- *2026*: Our paper *The State of RL4SE* was accepted by ACM TOSEM.
+- *2026*: Our paper *WebCQ* was accepted by ASE 2026.
 
-# 📝 Publications 
+# 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+1. [**TOSEM 2026, CCF-A**](https://dl.acm.org/journal/tosem) **Yujia Fan**, Zhengdong Huang, Jieming Zheng, Xiangyu Yan, Sinan Wang, Jie Zhang, and Yepang Liu. **The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering.** *ACM Transactions on Software Engineering and Methodology*, accepted, to appear.
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+2. [**ASE 2026, CCF-A**](https://conf.researchr.org/home/ase-2026) **Yujia Fan**, Sinan Wang, Zebang Fei, Yao Qin, Huaxuan Li, and Yepang Liu. **WebCQ: Cooperative Multi-Agent Deep Reinforcement Learning for Scalable Web GUI Testing.** *The 41st IEEE/ACM International Conference on Automated Software Engineering*, to appear. [[preprint](https://arxiv.org/abs/2606.22502)]
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+3. [**JCST 2025, CCF-B**](https://link.springer.com/journal/11390) Yige Chen, **Yujia Fan**, Sinan Wang, Yida Tao, and Yepang Liu. **HmTest: Automated Testing of HarmonyOS Apps via Model-Driven Navigation and Reinforcement Learning.** *Journal of Computer Science and Technology*.
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+4. [**ASE 2024, CCF-A**](https://conf.researchr.org/home/ase-2024) **Yujia Fan**, Sinan Wang, Zebang Fei, Yao Qin, Huaxuan Li, and Yepang Liu. **Can Cooperative Multi-Agent Reinforcement Learning Boost Automatic Web Testing? An Exploratory Study.** *The 39th IEEE/ACM International Conference on Automated Software Engineering*, pp. 14–26. [[pdf](https://yepangliu.github.io/files/ASE2024-MARG.pdf)]
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+5. [**ICSME 2024, CCF-B**](https://conf.researchr.org/home/icsme-2024) Siyi Wang, Sinan Wang, **Yujia Fan**, Xiaolei Li, and Yepang Liu. **Leveraging Large Vision-Language Model for Better Automatic Web GUI Testing.** *The 40th IEEE International Conference on Software Maintenance and Evolution*, pp. 125–137. [[pdf](https://arxiv.org/pdf/2410.12157)]
+
+6. [**DSA 2023**](https://dsa23.techconf.org/) **Yujia Fan**, Siyi Wang, Sinan Wang, Yepang Liu, Guoyao Wen, and Qi Rong. **A Comprehensive Evaluation of Q-Learning Based Automatic Web GUI Testing.** *The 10th International Conference on Dependable Systems and Their Applications*, pp. 12–23. [[pdf](https://yepangliu.github.io/files/DSA2023.pdf)]
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026.11*: Outstanding Graduate Student, Southern University of Science and Technology.
+- *2026.10*: National Scholarship.
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+# 📖 Education
+- *2024–Present*: Ph.D. student, Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
+- *2021–2024*: M.Sc., Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
+- *2017–2021*: B.Sc. in Computer Science and Technology, Hunan University.
