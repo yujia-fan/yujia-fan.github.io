@@ -16,7 +16,8 @@ My research interests include software engineering, software testing, reinforcem
 
 # 🔥 News
 - *2026.11*: Our paper *The State of RL4SE* was accepted by ACM TOSEM.
-- *2026.10*: Received the National Scholarship.
+- *2026.10*: Received the National Scholarship (awarded to approximately 3% of Ph.D. students at SUSTech).
+- *2026.09*: Received the Highest-Tier Academic Scholarship (awarded to approximately 20% of Ph.D. students in the Department of Computer Science and Engineering).
 - *2026.06*: Our paper *WebCQ* received a clear accept at ASE 2026 (acceptance rate: 9.3%).
 
 # 📝 Publications
@@ -35,7 +36,8 @@ My research interests include software engineering, software testing, reinforcem
 
 # 🎖 Honors and Awards
 - *2026.11*: Outstanding Graduate Student, Southern University of Science and Technology.
-- *2026.10*: National Scholarship.
+- *2026.10*: National Scholarship (awarded to approximately 3% of Ph.D. students at SUSTech).
+- *2026.09*: Highest-Tier Academic Scholarship (awarded to approximately 20% of Ph.D. students in the Department of Computer Science and Engineering).
 
 # 📖 Education
 - *2024–Present*: Ph.D. student, Department of Computer Science and Engineering, Southern University of Science and Technology. Advisor: Prof. [Yepang Liu](https://yepangliu.github.io/).
